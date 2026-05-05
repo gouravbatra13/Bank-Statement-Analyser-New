@@ -1,0 +1,6 @@
+{
+  "name": "LedgerLens",
+  "description": "AI-powered bank statement extractor. Convert PDF or image statements into structured CSV data instantly.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
